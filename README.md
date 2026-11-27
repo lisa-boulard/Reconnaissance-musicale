@@ -1,4 +1,8 @@
-Projet réalisé à 3;
+Projet réalisé à 3 :
+Vidéo :
+https://github.com/user-attachments/assets/d49340c5-9387-4093-aa72-7d97d95f7723
+Rapport : 
+[Rapport_Traitement_du_signal.pdf](https://github.
 
 # Reconnaissance musicale par empreintes audio
 
@@ -35,10 +39,5 @@ index inverse, alignement temporel par histogramme des delta, decision par seuil
 6. `evaluation_degradations.m` : brouhaha, passe-bande, reverberation (apres `evaluation.m`).
 8. `demo_micro.m` : demonstration en direct.
 9. `interface_parametres.m` : interface de parametrage (bonus).
-
-## Rapport + Vidéo
-Vidéo :
-https://github.com/user-attachments/assets/d49340c5-9387-4093-aa72-7d97d95f7723
-Rapport : 
-[Rapport_Traitement_du_signal.pdf](https://github.com/user-attachments/files/35513111/Rapport_Traitement_du_signal.pdf)
+com/user-attachments/files/35513111/Rapport_Traitement_du_signal.pdf)
 
