@@ -1,4 +1,6 @@
-# Reconnaissance musicale par empreintes audio (ESIEE OBL-4101)
+Projet réalisé à 3;
+
+# Reconnaissance musicale par empreintes audio
 
 Systeme de type Shazam (Wang 2003) : spectrogramme, carte de constellation, paires de pics,
 index inverse, alignement temporel par histogramme des delta, decision par seuil.
@@ -34,5 +36,9 @@ index inverse, alignement temporel par histogramme des delta, decision par seuil
 8. `demo_micro.m` : demonstration en direct.
 9. `interface_parametres.m` : interface de parametrage (bonus).
 
-## Reproductibilite
-`rng(1)` partout. Rapport : `evaluation.m` avec `nb_base = 100`, `nb_abs = 50`, `nq_neg = 2`, `Tq_ref = 5` s, RSB de reference 10 dB.
+## Rapport + Vidéo
+Vidéo :
+https://github.com/user-attachments/assets/d49340c5-9387-4093-aa72-7d97d95f7723
+Rapport : 
+[Rapport_Traitement_du_signal.pdf](https://github.com/user-attachments/files/35513111/Rapport_Traitement_du_signal.pdf)
+
